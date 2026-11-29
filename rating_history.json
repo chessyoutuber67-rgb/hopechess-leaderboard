@@ -113,6 +113,12 @@
             "rapid": 1590,
             "blitz": 1091,
             "bullet": 1015
+        },
+        {
+            "timestamp": "2026-11-29T00:50:11.357350+00:00",
+            "rapid": 1590,
+            "blitz": 1115,
+            "bullet": 1015
         }
     ],
     "fixyx": [
@@ -226,6 +232,12 @@
         },
         {
             "timestamp": "2026-11-28T00:58:25.370675+00:00",
+            "rapid": 873,
+            "blitz": 663,
+            "bullet": 1034
+        },
+        {
+            "timestamp": "2026-11-29T00:50:11.357350+00:00",
             "rapid": 873,
             "blitz": 663,
             "bullet": 1034
@@ -345,6 +357,12 @@
             "rapid": 288,
             "blitz": 387,
             "bullet": 306
+        },
+        {
+            "timestamp": "2026-11-29T00:50:11.357350+00:00",
+            "rapid": 288,
+            "blitz": 387,
+            "bullet": 306
         }
     ],
     "grecosacrifice": [
@@ -461,6 +479,12 @@
             "rapid": 1039,
             "blitz": 1155,
             "bullet": 1351
+        },
+        {
+            "timestamp": "2026-11-29T00:50:11.357350+00:00",
+            "rapid": 1039,
+            "blitz": 1124,
+            "bullet": 1397
         }
     ],
     "grecosacrifice2": [
@@ -577,6 +601,12 @@
             "rapid": 1500,
             "blitz": 1500,
             "bullet": null
+        },
+        {
+            "timestamp": "2026-11-29T00:50:11.357350+00:00",
+            "rapid": 1500,
+            "blitz": 1500,
+            "bullet": null
         }
     ],
     "roooosas": [
@@ -690,6 +720,12 @@
         },
         {
             "timestamp": "2026-11-28T00:58:25.370675+00:00",
+            "rapid": 1239,
+            "blitz": 1600,
+            "bullet": 1932
+        },
+        {
+            "timestamp": "2026-11-29T00:50:11.357350+00:00",
             "rapid": 1239,
             "blitz": 1600,
             "bullet": 1932
