@@ -1,23 +1,23 @@
 {
-    "updated_at": "2026-12-06T00:53:50.456231+00:00",
+    "updated_at": "2026-12-07T00:54:43.121504+00:00",
     "total_players": 7,
     "players": [
         {
             "username": "berniebunnytv",
-            "timestamp": "2026-12-06T00:53:50.456231+00:00",
+            "timestamp": "2026-12-07T00:54:43.121504+00:00",
             "rapid": 1580,
             "rapid_change": 0,
             "rapid_weekly_change": -10,
-            "blitz": 1121,
-            "blitz_change": -34,
-            "blitz_weekly_change": 6,
+            "blitz": 1137,
+            "blitz_change": 16,
+            "blitz_weekly_change": 22,
             "bullet": 1000,
             "bullet_change": 0,
             "bullet_weekly_change": -15
         },
         {
             "username": "fixyx",
-            "timestamp": "2026-12-06T00:53:50.456231+00:00",
+            "timestamp": "2026-12-07T00:54:43.121504+00:00",
             "rapid": 921,
             "rapid_change": 0,
             "rapid_weekly_change": 48,
@@ -30,33 +30,33 @@
         },
         {
             "username": "freddiedaman77",
-            "timestamp": "2026-12-06T00:53:50.456231+00:00",
+            "timestamp": "2026-12-07T00:54:43.121504+00:00",
             "rapid": 288,
             "rapid_change": 0,
             "rapid_weekly_change": 0,
-            "blitz": 425,
-            "blitz_change": 0,
-            "blitz_weekly_change": 38,
+            "blitz": 433,
+            "blitz_change": 8,
+            "blitz_weekly_change": 46,
             "bullet": 306,
             "bullet_change": 0,
             "bullet_weekly_change": 0
         },
         {
             "username": "grecosacrifice",
-            "timestamp": "2026-12-06T00:53:50.456231+00:00",
+            "timestamp": "2026-12-07T00:54:43.121504+00:00",
             "rapid": 1026,
             "rapid_change": 0,
             "rapid_weekly_change": -13,
             "blitz": 1164,
-            "blitz_change": -23,
+            "blitz_change": 0,
             "blitz_weekly_change": 40,
-            "bullet": 1476,
-            "bullet_change": -24,
-            "bullet_weekly_change": 79
+            "bullet": 1449,
+            "bullet_change": -27,
+            "bullet_weekly_change": 52
         },
         {
             "username": "grecosacrifice2",
-            "timestamp": "2026-12-06T00:53:50.456231+00:00",
+            "timestamp": "2026-12-07T00:54:43.121504+00:00",
             "rapid": 1500,
             "rapid_change": 0,
             "rapid_weekly_change": 0,
@@ -69,7 +69,7 @@
         },
         {
             "username": "roooosas",
-            "timestamp": "2026-12-06T00:53:50.456231+00:00",
+            "timestamp": "2026-12-07T00:54:43.121504+00:00",
             "rapid": 1239,
             "rapid_change": 0,
             "rapid_weekly_change": 0,
@@ -82,15 +82,15 @@
         },
         {
             "username": "luca_matsudaira",
-            "timestamp": "2026-12-06T00:53:50.456231+00:00",
-            "rapid": 1034,
-            "rapid_change": 0,
+            "timestamp": "2026-12-07T00:54:43.121504+00:00",
+            "rapid": 997,
+            "rapid_change": -37,
             "rapid_weekly_change": null,
             "blitz": 750,
             "blitz_change": 0,
             "blitz_weekly_change": null,
             "bullet": 701,
-            "bullet_change": 8,
+            "bullet_change": 0,
             "bullet_weekly_change": null
         }
     ],
@@ -116,15 +116,15 @@
             },
             {
                 "rank": 4,
-                "username": "luca_matsudaira",
-                "rating": 1034,
+                "username": "grecosacrifice",
+                "rating": 1026,
                 "change": 0
             },
             {
                 "rank": 5,
-                "username": "grecosacrifice",
-                "rating": 1026,
-                "change": 0
+                "username": "luca_matsudaira",
+                "rating": 997,
+                "change": -37
             },
             {
                 "rank": 6,
@@ -156,13 +156,13 @@
                 "rank": 3,
                 "username": "grecosacrifice",
                 "rating": 1164,
-                "change": -23
+                "change": 0
             },
             {
                 "rank": 4,
                 "username": "berniebunnytv",
-                "rating": 1121,
-                "change": -34
+                "rating": 1137,
+                "change": 16
             },
             {
                 "rank": 5,
@@ -179,8 +179,8 @@
             {
                 "rank": 7,
                 "username": "freddiedaman77",
-                "rating": 425,
-                "change": 0
+                "rating": 433,
+                "change": 8
             }
         ],
         "bullet": [
@@ -193,8 +193,8 @@
             {
                 "rank": 2,
                 "username": "grecosacrifice",
-                "rating": 1476,
-                "change": -24
+                "rating": 1449,
+                "change": -27
             },
             {
                 "rank": 3,
@@ -212,7 +212,7 @@
                 "rank": 5,
                 "username": "luca_matsudaira",
                 "rating": 701,
-                "change": 8
+                "change": 0
             },
             {
                 "rank": 6,
@@ -228,12 +228,12 @@
             "change": 0
         },
         "blitz": {
-            "username": "fixyx",
-            "change": 0
+            "username": "berniebunnytv",
+            "change": 16
         },
         "bullet": {
-            "username": "luca_matsudaira",
-            "change": 8
+            "username": "berniebunnytv",
+            "change": 0
         }
     },
     "weekly_climbers": {
@@ -244,43 +244,43 @@
                 "rating": 921,
                 "change": 48,
                 "from_timestamp": "2026-11-29T00:50:11.357350+00:00",
-                "to_timestamp": "2026-12-06T00:53:50.456231+00:00"
+                "to_timestamp": "2026-12-07T00:54:43.121504+00:00"
             }
         ],
         "blitz": [
             {
                 "rank": 1,
+                "username": "freddiedaman77",
+                "rating": 433,
+                "change": 46,
+                "from_timestamp": "2026-11-29T00:50:11.357350+00:00",
+                "to_timestamp": "2026-12-07T00:54:43.121504+00:00"
+            },
+            {
+                "rank": 2,
                 "username": "grecosacrifice",
                 "rating": 1164,
                 "change": 40,
                 "from_timestamp": "2026-11-29T00:50:11.357350+00:00",
-                "to_timestamp": "2026-12-06T00:53:50.456231+00:00"
-            },
-            {
-                "rank": 2,
-                "username": "freddiedaman77",
-                "rating": 425,
-                "change": 38,
-                "from_timestamp": "2026-11-29T00:50:11.357350+00:00",
-                "to_timestamp": "2026-12-06T00:53:50.456231+00:00"
+                "to_timestamp": "2026-12-07T00:54:43.121504+00:00"
             },
             {
                 "rank": 3,
                 "username": "berniebunnytv",
-                "rating": 1121,
-                "change": 6,
+                "rating": 1137,
+                "change": 22,
                 "from_timestamp": "2026-11-29T00:50:11.357350+00:00",
-                "to_timestamp": "2026-12-06T00:53:50.456231+00:00"
+                "to_timestamp": "2026-12-07T00:54:43.121504+00:00"
             }
         ],
         "bullet": [
             {
                 "rank": 1,
                 "username": "grecosacrifice",
-                "rating": 1476,
-                "change": 79,
+                "rating": 1449,
+                "change": 52,
                 "from_timestamp": "2026-11-29T00:50:11.357350+00:00",
-                "to_timestamp": "2026-12-06T00:53:50.456231+00:00"
+                "to_timestamp": "2026-12-07T00:54:43.121504+00:00"
             }
         ]
     }
