@@ -179,6 +179,12 @@
             "rapid": 1620,
             "blitz": 1137,
             "bullet": 1000
+        },
+        {
+            "timestamp": "2026-12-10T01:23:02.072547+00:00",
+            "rapid": 1620,
+            "blitz": 1137,
+            "bullet": 1000
         }
     ],
     "fixyx": [
@@ -358,6 +364,12 @@
         },
         {
             "timestamp": "2026-12-09T01:07:39.100092+00:00",
+            "rapid": 904,
+            "blitz": 653,
+            "bullet": 1006
+        },
+        {
+            "timestamp": "2026-12-10T01:23:02.072547+00:00",
             "rapid": 904,
             "blitz": 653,
             "bullet": 1006
@@ -543,6 +555,12 @@
             "rapid": 288,
             "blitz": 421,
             "bullet": 306
+        },
+        {
+            "timestamp": "2026-12-10T01:23:02.072547+00:00",
+            "rapid": 288,
+            "blitz": 415,
+            "bullet": 306
         }
     ],
     "grecosacrifice": [
@@ -725,6 +743,12 @@
             "rapid": 1054,
             "blitz": 1172,
             "bullet": 1536
+        },
+        {
+            "timestamp": "2026-12-10T01:23:02.072547+00:00",
+            "rapid": 1054,
+            "blitz": 1172,
+            "bullet": 1605
         }
     ],
     "grecosacrifice2": [
@@ -904,6 +928,12 @@
         },
         {
             "timestamp": "2026-12-09T01:07:39.100092+00:00",
+            "rapid": 1500,
+            "blitz": 1500,
+            "bullet": null
+        },
+        {
+            "timestamp": "2026-12-10T01:23:02.072547+00:00",
             "rapid": 1500,
             "blitz": 1500,
             "bullet": null
@@ -1089,6 +1119,12 @@
             "rapid": 1239,
             "blitz": 1602,
             "bullet": 1932
+        },
+        {
+            "timestamp": "2026-12-10T01:23:02.072547+00:00",
+            "rapid": 1239,
+            "blitz": 1602,
+            "bullet": 1932
         }
     ],
     "luca_matsudaira": [
@@ -1151,6 +1187,12 @@
             "rapid": 1005,
             "blitz": 750,
             "bullet": 711
+        },
+        {
+            "timestamp": "2026-12-10T01:23:02.072547+00:00",
+            "rapid": 1005,
+            "blitz": 750,
+            "bullet": 721
         }
     ]
 }
