@@ -197,6 +197,12 @@
             "rapid": 1679,
             "blitz": 1188,
             "bullet": 1000
+        },
+        {
+            "timestamp": "2026-12-13T01:27:26.461939+00:00",
+            "rapid": 1687,
+            "blitz": 1188,
+            "bullet": 1000
         }
     ],
     "fixyx": [
@@ -394,6 +400,12 @@
         },
         {
             "timestamp": "2026-12-12T01:16:35.370863+00:00",
+            "rapid": 904,
+            "blitz": 661,
+            "bullet": 1006
+        },
+        {
+            "timestamp": "2026-12-13T01:27:26.461939+00:00",
             "rapid": 904,
             "blitz": 661,
             "bullet": 1006
@@ -597,6 +609,12 @@
             "rapid": 288,
             "blitz": 423,
             "bullet": 306
+        },
+        {
+            "timestamp": "2026-12-13T01:27:26.461939+00:00",
+            "rapid": 288,
+            "blitz": 423,
+            "bullet": 306
         }
     ],
     "grecosacrifice": [
@@ -797,6 +815,12 @@
             "rapid": 1045,
             "blitz": 1156,
             "bullet": 1561
+        },
+        {
+            "timestamp": "2026-12-13T01:27:26.461939+00:00",
+            "rapid": 1034,
+            "blitz": 1156,
+            "bullet": 1551
         }
     ],
     "grecosacrifice2": [
@@ -994,6 +1018,12 @@
         },
         {
             "timestamp": "2026-12-12T01:16:35.370863+00:00",
+            "rapid": 1500,
+            "blitz": 1500,
+            "bullet": null
+        },
+        {
+            "timestamp": "2026-12-13T01:27:26.461939+00:00",
             "rapid": 1500,
             "blitz": 1500,
             "bullet": null
@@ -1197,6 +1227,12 @@
             "rapid": 1222,
             "blitz": 1602,
             "bullet": 1924
+        },
+        {
+            "timestamp": "2026-12-13T01:27:26.461939+00:00",
+            "rapid": 1222,
+            "blitz": 1602,
+            "bullet": 1924
         }
     ],
     "luca_matsudaira": [
@@ -1277,11 +1313,23 @@
             "rapid": 1013,
             "blitz": 768,
             "bullet": 706
+        },
+        {
+            "timestamp": "2026-12-13T01:27:26.461939+00:00",
+            "rapid": 1021,
+            "blitz": 768,
+            "bullet": 714
         }
     ],
     "hotdawg2531": [
         {
             "timestamp": "2026-12-12T01:16:35.370863+00:00",
+            "rapid": 278,
+            "blitz": 199,
+            "bullet": 329
+        },
+        {
+            "timestamp": "2026-12-13T01:27:26.461939+00:00",
             "rapid": 278,
             "blitz": 199,
             "bullet": 329
